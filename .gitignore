@@ -1,0 +1,4 @@
+# local preview artifacts
+.playwright-mcp/
+preview-*.png
+*.log
