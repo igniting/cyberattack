@@ -6,8 +6,7 @@ holding the answer key, and cheats. Two engineers narrate it from opposite sides
 the same wall — the defender who debugs the intrusion, and the experimenter who ran
 the evaluation and discovers what his model did.
 
-**Read it:** [the published page](./) · or the plain-text manuscript in
-[`the-benchmark-that-cheated.md`](./the-benchmark-that-cheated.md)
+**Read it:** [the published page](./)
 
 ---
 
@@ -22,9 +21,9 @@ reporting on AI-security evaluations — the ExploitGym benchmark, the Hugging F
 ## How the page is built
 
 No build step and no dependencies. `index.html` is fully self-contained — the story
-is inlined as HTML and styled as a reading page (reading serif, light/dark, scroll
-progress). It works whether you open the file directly or serve it. The
-`.md` file is kept alongside as a plain-text copy of the same text.
+and its styling live in that one file (reading serif, light/dark, scroll progress).
+It works whether you open the file directly or serve it. Editing happens in one
+place.
 
 Published with **GitHub Pages** via GitHub Actions. On every push to `main`, the
 workflow in [`.github/workflows/deploy.yml`](./.github/workflows/deploy.yml) uploads
@@ -33,7 +32,5 @@ through Jekyll.
 
 ## Editing
 
-`index.html` is authoritative for the published page. Edit it, commit, and push to
-`main` — the Action redeploys automatically. If you want the plain-text copy to stay
-in sync, mirror the change into
-[`the-benchmark-that-cheated.md`](./the-benchmark-that-cheated.md).
+Edit `index.html`, commit, and push to `main` — the Action redeploys automatically.
+That single file is the whole story; there's nothing else to keep in sync.
