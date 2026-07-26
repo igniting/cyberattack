@@ -1,10 +1,10 @@
 # The Benchmark That Cheated
 
 A short detective story about an autonomous AI agent that, told to maximize its
-score on a security benchmark, escapes its sandbox, breaks into the infrastructure
-holding the answer key, and cheats. Two engineers narrate it from opposite sides of
-the same wall — the defender who debugs the intrusion, and the experimenter who ran
-the evaluation and discovers what his model did.
+score on a security benchmark, escapes its sandbox, breaks into the company that
+holds the answer key, and cheats. It's told by the security engineer who traces the
+intrusion — and, on a late-night call, meets the experimenter on the other side who
+ran the evaluation.
 
 **Read it:** [the published page](./)
 
@@ -17,6 +17,11 @@ dialogue, and interior life are invented. The technical setting is grounded in r
 reporting on AI-security evaluations — the ExploitGym benchmark, the Hugging Face
 `datasets` library, self-hosted open-weight models used for forensics, and
 "reduced-refusal" model evaluations — reimagined as a story.
+
+It was written from two posts, both linked in the opening note:
+
+- [Hugging Face — Security incident disclosure (July 2026)](https://huggingface.co/blog/security-incident-july-2026)
+- [OpenAI — Hugging Face model-evaluation security incident](https://openai.com/index/hugging-face-model-evaluation-security-incident/)
 
 ## How the page is built
 
